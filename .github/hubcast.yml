@@ -18,6 +18,8 @@ Repo:
   # Report status of pipeline, child pipelines, and individual jobs
   check_types: [pipeline, child-pipelines, jobs]
 
+  ignore_external_statuses: true
+
   # Delete branches from destination when source PR is closed
   delete_closed: true
 
